@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF6EF;
+  --color-champagne: #E9DCC8;
+  --color-gold: #B69A62;
+  --color-gold-light: #D4BE8D;
+  --color-gold-dark: #8E733E;
+  --color-brown: #49382E;
+  --color-brown-light: #6E584B;
+  --color-sage: #879078;
+  --color-sage-light: #A4AC96;
+  --color-cream: #FFFDF8;
+
+  --font-serif-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-serif-title: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF6EF;
+    color: #49382E;
+    font-family: var(--font-sans-body);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAF6EF;
+  }
+}
+
+/* Handmade ivory paper subtle texture */
+.paper-texture {
+  background-color: #FAF6EF;
+  background-image:
+    radial-gradient(at 20% 25%, rgba(233, 220, 200, 0.45) 0px, transparent 55%),
+    radial-gradient(at 80% 15%, rgba(182, 154, 98, 0.09) 0px, transparent 45%),
+    radial-gradient(at 50% 85%, rgba(233, 220, 200, 0.35) 0px, transparent 55%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+.cream-card {
+  background-color: #FFFDF8;
+  border: 1px solid rgba(182, 154, 98, 0.32);
+  box-shadow:
+    0 12px 36px -12px rgba(73, 56, 46, 0.08),
+    inset 0 0 0 1px rgba(255, 253, 248, 0.9);
+}
+
+.temple-frame {
+  position: relative;
+  border: 1px solid rgba(182, 154, 98, 0.42);
+}
+
+.temple-frame::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(182, 154, 98, 0.24);
+  pointer-events: none;
+}
+
+.font-display {
+  font-family: var(--font-serif-display);
+}
+
+.font-title {
+  font-family: var(--font-serif-title);
+}
+
+.font-body {
+  font-family: var(--font-sans-body);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF6EF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4BE8D;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B69A62;
+}
