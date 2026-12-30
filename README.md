@@ -9,7 +9,7 @@ A luxury, cinematic South Indian digital wedding invitation website for **Sri Na
 - **Families:** Pratapa & Bhamidipati Families
 - **Wedding Celebration:** 20 February 2027
 - **Wedding Muhurtham:** 21 February 2027 at 12:25 AM (Early Morning, IST)
-- **Venue:** Aahwan Convention, 1st Ward, Sai Balaji Nagar, 1-23/1, 1st Lane, Ajit Singh Nagar, PNT Colony, Payikapuram, Vijayawada, Andhra Pradesh 520012.
+- **Venue:** Aahwan Convention, Near Pipula Road Junction, Opp. Lane to SBI Singh Nagar, Vijayawada, N.T.R. District, Andhra Pradesh - 520012.
 
 ---
 

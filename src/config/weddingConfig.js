@@ -55,7 +55,7 @@ export const weddingConfig = {
   venue: {
     name: 'AAHWAN CONVENTION',
     address:
-      '1st Ward, Sai Balaji Nagar, 1-23/1, 1st Lane, Ajit Singh Nagar, PNT Colony, Payikapuram, Vijayawada, Andhra Pradesh 520012.',
+      'Near Pipula Road Junction, Opp. Lane to SBI Singh Nagar, Vijayawada, N.T.R. District, Andhra Pradesh - 520012.',
     googleMapsUrl: 'https://maps.app.goo.gl/uGwfKyXPyvCxT34U7',
   },
 
